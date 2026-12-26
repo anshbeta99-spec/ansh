@@ -1,6 +1,6 @@
 export const letter: string[] = [
   'Hey Dishi...',
-  'Mujhe pata hai tune mujhe kaha tha " uk i have a bf"... aur mai teri baat respect karta hu. Bas kuch last baatein kehni thi...',
+  'Mujhe pata hai tune mujhe kaha tha " leave me alone uk i have a bf"... aur mai teri baat respect karta hu. Bas kuch last baatein kehni thi...',
   'Tune mere frnd ko kaha tha na ki "its impossible to miss u?"... Shayad tujhe idea bhi nhi hai ki mai tujhe kitna miss karta hu...',
   'Bhale hi tune mere chats ke bohot kam reply diye... kabhi kabhi dry replies bhi diye... but pta nhi kyu, tere woh chote chote replies bhi mere liye bohot acche hote the...',
   'Aaj bhi kabhi kabhi teri woh pics dekhta hu jisme tune Navratri me chaniya choli pehni thi... pta nhi kyu but unhe dekh ke bohot kuch feel hota hai...',
