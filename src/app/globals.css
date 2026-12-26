@@ -1,0 +1,17 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#090609;color:#FFF5F7;font-family:'Cormorant Garamond',Georgia,serif;overflow-x:hidden}
+.hand{font-family:'Kalam',cursive;font-weight:300}
+.glass{background:rgba(37,13,26,.55);border:1px solid rgba(214,184,120,.25);backdrop-filter:blur(14px);box-shadow:0 24px 70px rgba(0,0,0,.5)}
+.btn{border:1px solid #D6B878;border-radius:99px;padding:.8rem 1.7rem;font-size:1.15rem;transition:.3s;min-height:48px}
+.btn:hover,.btn:focus-visible{background:#FF8FAB;color:#090609;box-shadow:0 0 30px #FF8FAB88}
+.aurora{position:fixed;inset:-30%;z-index:-2;background:radial-gradient(circle at 30% 35%,#250D1A,transparent 45%),radial-gradient(circle at 72% 70%,#3a1028aa,transparent 40%);animation:drift 18s ease-in-out infinite alternate}
+.dot{position:fixed;z-index:-1;border-radius:99px;background:#FFF5F7;animation:twinkle 4s ease-in-out infinite}
+.float{position:fixed;bottom:-8%;z-index:-1;color:#FF8FAB;opacity:0;animation:rise 16s linear infinite}
+.bar{width:3px;height:14px;background:#D6B878;transform-origin:bottom;transform:scaleY(.25)}
+.on .bar{animation:eq .8s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6%,-5%)}}
+@keyframes twinkle{50%{opacity:.1}}
+@keyframes rise{10%{opacity:.45}to{transform:translateY(-115vh) rotate(20deg);opacity:0}}
+@keyframes eq{to{transform:scaleY(1)}}
+@media(max-width:640px){.dot:nth-child(2n),.float:nth-child(2n){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
